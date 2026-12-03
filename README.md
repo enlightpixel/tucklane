@@ -1,6 +1,6 @@
-# Tucklane for macOS and Windows
+# Tucklane — desktop workspace manager for macOS and Windows
 
-Park a project with a clear next step. Start with the blank checklist or the filled example below. Both work in any Markdown editor.
+End the day with a project you can reopen tomorrow. Tucklane saves a working set of apps, files and connected Chrome or Edge tabs, along with a note about what to do next. The free handoff checklist and filled example below also work in any Markdown editor.
 
 - [Tucklane product page](https://enlightpixel.com/products/tucklane)
 - [Official installers and requirements](https://enlightpixel.com/products/tucklane/download)
@@ -15,7 +15,7 @@ Park a project with a clear next step. Start with the blank checklist or the fil
 2. Fill in the handoff template, or create a workspace in Tucklane and record its supported context. Write one concrete next step.
 3. Park the project. Review any optional window-closing actions, then resume and check what actually reopened. Resume leaves recording paused until you start it again.
 
-Tucklane reopens supported saved references. Save unsaved work and back up file contents separately. The template also works as a plain Markdown checklist without installing the app.
+Tucklane reopens the supported references you select. Save unsaved work in the original apps and keep a separate backup of the project files.
 
 ## In the app
 
@@ -27,12 +27,18 @@ Save a checkpoint and write down the next action before you switch projects.
 
 ![Tucklane checkpoint dialog with a next-action field](docs/screenshots/checkpoint.png)
 
-## Browser and editor
+## Can I save Chrome or Edge tabs by project?
 
-The browser companion can add tab context for Chrome and Edge. Follow the official download documentation, then check that the app detects the intended browser profile. VS Code workspace context uses the optional VSIX when offered for your release. Start with a disposable browser profile and sample workspace when diagnosing a problem.
+Connect the browser companion to the profile you use for that project. Free supports one chosen browser profile. Pro supports multiple profiles. Make a checkpoint with one test tab to confirm capture before using it with important work. See [installer and companion setup](https://enlightpixel.com/products/tucklane/download).
 
-If a tab is missing on resume, first check whether it was present in the saved workspace. If it was missing there too, check the selected browser profile and capture a fresh checkpoint with one test tab. If the tab was saved, review which references you selected to resume.
+If a tab is missing on resume, check whether it was in the saved workspace. If it was missing there too, verify the connected profile and capture a fresh checkpoint with one test tab. If the tab was saved, review which references you selected to resume.
+
+### What if my windows move when I unplug a monitor?
+
+First check the display and window settings for your operating system. Tucklane can help you reopen the project you saved. Pro can apply supported layouts, and window placement depends on the OS and connected displays. See the [external monitor troubleshooting guide for Mac and Windows](https://enlightpixel.com/blog/fix-external-monitor-window-scattering-mac-windows-11) or [compare Tucklane, Workona and PowerToys Workspaces](https://enlightpixel.com/compare/tucklane-vs-alternatives).
 
 ## Get help
 
-Use Issues for reproducible bugs and workflow ideas. Include the app version, OS, and steps with sample data. For payments, licenses, private workspaces or personal details, use [private support](https://enlightpixel.com/contact).
+Use Issues for reproducible bugs and workflow ideas. Include the app version, OS, and steps with sample data. Send billing or license questions to [EnlightPixel support](https://enlightpixel.com/contact).
+
+The [MIT license](LICENSE) covers the materials in this repository. The desktop app is distributed through EnlightPixel.
