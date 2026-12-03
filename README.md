@@ -21,11 +21,11 @@ Tucklane reopens the supported references you select. Save unsaved work in the o
 
 Open the workspace to see what you saved and where to pick up.
 
-![Tucklane workspace with saved apps, files, browser references, and a next step](docs/screenshots/workspace.png)
+![Tucklane workspace showing the active project, captured items and next-step note](docs/screenshots/project-workspace.webp)
 
-Save a checkpoint and write down the next action before you switch projects.
+Save a checkpoint and write down the next action before you switch projects. Open checkpoint history to find the stopping point you want to resume.
 
-![Tucklane checkpoint dialog with a next-action field](docs/screenshots/checkpoint.png)
+![Tucklane checkpoint history showing saved stopping points for the current project](docs/screenshots/checkpoint-history.webp)
 
 ## Can I save Chrome or Edge tabs by project?
 
@@ -35,10 +35,10 @@ If a tab is missing on resume, check whether it was in the saved workspace. If i
 
 ### What if my windows move when I unplug a monitor?
 
-First check the display and window settings for your operating system. Tucklane can help you reopen the project you saved. Pro can apply supported layouts, and window placement depends on the OS and connected displays. See the [external monitor troubleshooting guide for Mac and Windows](https://enlightpixel.com/blog/fix-external-monitor-window-scattering-mac-windows-11) or [compare Tucklane, Workona and PowerToys Workspaces](https://enlightpixel.com/compare/tucklane-vs-alternatives).
+Use the [monitor resume checklist](templates/monitor-resume-checklist.md) to see which project references reopen and where their windows land. Tucklane can help you reopen the project you saved. Pro can apply supported layouts, and window placement depends on the OS and connected displays. See the [external monitor troubleshooting guide for Mac and Windows](https://enlightpixel.com/blog/fix-external-monitor-window-scattering-mac-windows-11) or [compare Tucklane, Workona and PowerToys Workspaces](https://enlightpixel.com/compare/tucklane-vs-alternatives).
 
 ## Get help
 
 Use Issues for reproducible bugs and workflow ideas. Include the app version, OS, and steps with sample data. Send billing or license questions to [EnlightPixel support](https://enlightpixel.com/contact).
 
-The [MIT license](LICENSE) covers the materials in this repository. The desktop app is distributed through EnlightPixel.
+See [LICENSE](LICENSE) for MIT terms and [NOTICE](NOTICE.md) for what they cover.

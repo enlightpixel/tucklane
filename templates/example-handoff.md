@@ -4,14 +4,16 @@
 
 **Last verified:** Tuesday, before switching projects
 
+**Connected browser profile:** Edge · Atlas work
+
 **Next action:** Open the install guide and check that the Windows screenshot matches the current installer.
 
 | Reference | How to reopen it | Why it matters |
 | --- | --- | --- |
 | Drafts folder | Open `Atlas/docs` from the project folder | Contains the revised instructions |
 | Editor workspace | Open Atlas in your editor and find `install.md` | The first two sections are ready for review |
-| Release checklist | Open the Atlas release checklist tab | Shows items that still need approval |
+| Release checklist | Open the Atlas release checklist tab in the Atlas work profile | Shows items that still need approval |
 
-**Before parking:** Save the draft. Leave the current screenshot in the project folder.
+**Before parking:** Save the draft, leave the screenshot in the project folder and confirm the release checklist appears in the saved workspace.
 
 **On resume:** Compare the screenshot, note any mismatch in the checklist, then update the guide.
