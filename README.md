@@ -1,4 +1,4 @@
-# Tucklane — desktop workspace manager for macOS and Windows
+# Tucklane — desktop workspace manager for Windows
 
 End the day with a project you can reopen tomorrow. Tucklane saves a working set of apps, files and connected Chrome or Edge tabs, along with a note about what to do next. The free handoff checklist and filled example below also work in any Markdown editor.
 
